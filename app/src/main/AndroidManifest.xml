@@ -1,0 +1,91 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <queries>
+        <package android:name="com.roblox.client" />
+    </queries>
+
+    <application
+        android:allowBackup="true"
+        android:label="RIVALS BOOST"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar"
+        android:usesCleartextTraffic="false">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".RivalsBoostMenu"
+            android:exported="false" />
+
+        <activity
+            android:name=".RivalsBoostVerification"
+            android:exported="false" />
+
+        <activity
+            android:name=".RivalsBoostPerformance"
+            android:exported="false" />
+
+        <activity
+            android:name=".RivalsBoostGraphics"
+            android:exported="false" />
+
+        <activity
+            android:name=".RivalsBoostDisplay"
+            android:exported="false" />
+
+        <activity
+            android:name=".RivalsBoostOptimizer"
+            android:exported="false" />
+
+        <activity
+            android:name=".RivalsBoostMemory"
+            android:exported="false" />
+
+        <activity
+            android:name=".RivalsBoostGameMode"
+            android:exported="false" />
+
+        <activity
+            android:name=".RivalsBoostSettings"
+            android:exported="false" />
+
+        <activity
+            android:name=".RivalsBoostAdvanced"
+            android:exported="false" />
+
+        <activity
+            android:name=".RivalsBoostPerformancePlus"
+            android:exported="false" />
+
+        <activity
+            android:name=".RivalsBoostAndroidPermissions"
+            android:exported="false" />
+
+        <activity
+            android:name=".RivalsBoostShizuku"
+            android:exported="false" />
+
+        <activity
+            android:name=".RivalsBoostRestore"
+            android:exported="false" />
+
+        <activity
+            android:name=".RivalsBoostAppIdentity"
+            android:exported="false" />
+
+        <activity
+            android:name=".RivalsBoostIntegration"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+    </application>
+</manifest>
